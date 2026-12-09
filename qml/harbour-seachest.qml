@@ -94,6 +94,12 @@ ApplicationWindow {
 
                 if (fileSize > 157286400) { // 150 MiB = 157,286,400 Bytes
 
+                    uploadTotalSegments = Math.ceil(fileSize / 157286400);
+                    uploadLargeItemSize = fileSize;
+                    uploadOffsetValue = 0;
+                    activeUlLarge = true;
+                    uploadModel.set(0, {"currentUlItem": selectedFileName, "currentUlItemPath": selectedLocalFile, "currentFolderPath": uploadToHere, "uploadProgress": 0.0, "uploadProgressPct": "0%", "currentUlItemLarge": "[1/" + uploadTotalSegments + "] " + selectedFileName});
+
                     if ((tokenWillExpireAt - rightNow) < 7200) { // allowing for 2 hours for large uploads (all parts) if on a slow connection etc.
 
                         console.log("Refreshing token prior to the upload request being made.");
@@ -101,20 +107,13 @@ ApplicationWindow {
 
                     }
 
-                    else {
-
-                        uploadTotalSegments = Math.ceil(fileSize / 157286400);
-                        uploadLargeItemSize = fileSize;
-                        uploadOffsetValue = 0;
-                        activeUlLarge = true;
-                        uploadModel.set(0, {"currentUlItem": selectedFileName, "currentUlItemPath": selectedLocalFile, "currentFolderPath": uploadToHere, "uploadProgress": 0.0, "uploadProgressPct": "0%", "currentUlItemLarge": "[1/" + uploadTotalSegments + "] " + selectedFileName});
-                        mainUpload.largeUpload("https://content.dropboxapi.com/2/files/upload_session/start", selectedLocalFile, "{\"close\":false}", "UPLOAD_START", 0, "Bearer " + settings.accessKey);
-
-                    }
+                    else mainUpload.largeUpload("https://content.dropboxapi.com/2/files/upload_session/start", selectedLocalFile, "{\"close\":false}", "UPLOAD_START", 0, "Bearer " + settings.accessKey);
 
                 }
 
                 else {
+
+                    uploadModel.set(0, {"currentUlItem": selectedFileName, "currentUlItemPath": selectedLocalFile, "currentFolderPath": uploadToHere, "uploadProgress": 0.0, "uploadProgressPct": "0%"});
 
                     if ((tokenWillExpireAt - rightNow) < 1800) {
 
@@ -126,7 +125,6 @@ ApplicationWindow {
                     else {
 
                         activeUlLarge = false;
-                        uploadModel.set(0, {"currentUlItem": selectedFileName, "currentUlItemPath": selectedLocalFile, "currentFolderPath": uploadToHere, "uploadProgress": 0.0, "uploadProgressPct": "0%"});
                         mainUpload.upload("https://content.dropboxapi.com/2/files/upload", selectedLocalFile, "{\"path\":\"" + uploadToHere + "/" + selectedFileName + "\"}", "Bearer " + settings.accessKey);
 
                     }
