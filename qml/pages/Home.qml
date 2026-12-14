@@ -7,8 +7,6 @@ Page {
 
     id: page
     allowedOrientations: Orientation.PortraitMask
-
-    property string currentDownload
     property string localHeaderName
     property string currentFolderPath
     property bool homeFolder
@@ -313,7 +311,6 @@ Page {
 
     SilicaListView {
 
-        id: listView
         model: folderListModel
         clip: true
         anchors.fill: parent
@@ -363,7 +360,6 @@ Page {
 
             MenuItem {
 
-                id: createFolderMenu
                 text: qsTr("Create Folder")
 
                 onClicked: {
@@ -1007,7 +1003,7 @@ Page {
                     else { // revert to default download folder being system Downloads folder.
 
                         settings.downloadToDownloads = true;
-                        settings.downloadDestination = defaultDownloadsLocation;
+                        settings.downloadDestination = StandardPaths.download;
                         settings.sync();
 
                         if (containerRequest.fileAlreadyExists(settings.downloadDestination + '/' + itemName) && settings.overwriteWarning) pageStack.push(confirmOverwriteDialog, {"fileName": itemName, "fileId": itemID});
@@ -1061,7 +1057,7 @@ Page {
                     else {
 
                         settings.downloadToDownloads = true;
-                        settings.downloadDestination = defaultDownloadsLocation;
+                        settings.downloadDestination = StandardPaths.download;
                         settings.sync();
 
                         if (containerRequest.fileAlreadyExists(settings.downloadDestination + '/' + itemName + ".zip") && settings.overwriteWarning) pageStack.push(confirmOverwriteDialog, {"fileName": itemName + ".zip", "fileId": itemID});
@@ -1212,7 +1208,6 @@ Page {
 
                             Row {
 
-                                id: fileIconRow
                                 width: parent.width
 
                                 Icon {
@@ -1346,6 +1341,8 @@ Page {
                 width: parent.width
 
                 DialogHeader { }
+
+                Component.onCompleted: folderNameText.forceActiveFocus();
 
                 Label {
 
