@@ -35,7 +35,6 @@ Page {
             ComboBox {
 
                 label: qsTr("Action to download a file")
-                id: downloadActionCombo
                 width: parent.width
                 currentIndex: settings.itemTapToDl ? 0 : 1
                 leftMargin: Theme.horizontalPageMargin
@@ -81,7 +80,6 @@ Page {
 
             TextSwitch {
 
-                id: overwriteWarningSwitch
                 text: qsTr("Show warning prior to overwriting a file on device");
                 checked: settings.overwriteWarning
 
@@ -111,7 +109,7 @@ Page {
                         checked = true;
                         description = "";
                         settings.downloadToDownloads = true;
-                        settings.downloadDestination = defaultDownloadsLocation;
+                        settings.downloadDestination = StandardPaths.download;
                         settings.sync();
 
                     }
@@ -128,7 +126,6 @@ Page {
 
             TextSwitch {
 
-                id: justSearchFolderSwitch
                 text: qsTr("Show option to search current folder only")
                 checked: settings.justSearchFolder
 
@@ -175,6 +172,13 @@ Page {
                     }
 
                 }
+
+            }
+
+            Item {
+
+                width: parent.width
+                height: Theme.paddingLarge
 
             }
 
