@@ -8,20 +8,15 @@ CoverBackground {
 
     Image {
 
-        id: coverBackgroundIcon
-        source: "harbour-seachest-grayscale.png"
-        width: parent.height - (Theme.paddingMedium * 2)
-        height: width
+        source: Theme.colorScheme == Theme.LightOnDark ? "seachestbinaryimage-invert.png" : "seachestbinaryimage.png"
+        width: parent.width - (Theme.paddingLarge * 4)
         fillMode: Image.PreserveAspectFit
         opacity: 0.15
 
         anchors {
 
             verticalCenter: parent.verticalCenter
-            bottom: parent.bottom
-            bottomMargin: Theme.paddingMedium
-            right: parent.right
-            rightMargin: Theme.paddingMedium
+            horizontalCenter: parent.horizontalCenter
 
         }
 
@@ -31,20 +26,25 @@ CoverBackground {
 
         CoverAction {
 
-            id: uploadFromCoverButton
             iconSource: Theme.colorScheme == Theme.LightOnDark ? "icon-cover-up.png" : "icon-cover-up-light-theme.png"
 
             onTriggered: {
 
                 if (settings.accessKey !== "" && !activeUlTransfer) {
 
+                    console.log("activeUlTransfer is false.");
                     currentUploadFolderPath = "";
-                    pageStack.push(filePickerPage);
                     mainAppWindow.activate();
+                    pageStack.push(filePickerPage);
 
                 }
 
-                else if (activeUlTransfer) mainAppWindow.activate(); // just bring app to focus -- ongoing UL transfer will be then visible.
+                else if (activeUlTransfer) {
+
+                    console.log("activeUlTransfer is true.");
+                    mainAppWindow.activate();
+
+                }
 
             }
 
