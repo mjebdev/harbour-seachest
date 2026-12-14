@@ -1,19 +1,29 @@
 # SeaChest
-A Dropbox client for Sailfish OS.
-
-Version 0.6.1  
+A Dropbox client for Sailfish OS.  
+  
+Version 0.7  
 Licensed under GNU GPLv3  
-Tested on SFOS versions 4.6 and 5.0  
-
+Tested on SFOS version 5.x  
+  
 SeaChest is an unofficial application and is in no way associated with Dropbox, Inc.  
+  
+*Thank you to the following contributors:*  
+[eson57](https://github.com/eson57) for Swedish translation.  
+[legacychimera247](https://github.com/legacychimera247) for Italian translation.  
+  
+Treasure chest icon is from Flaticon:  
+[Inventory icons created by Magnific - Flaticon](https://www.flaticon.com/free-icons/inventory "inventory icons")  
+  
+Previous treasure chest icon for versions 0.1 thru 0.6.1 was from Vecteezy using a Pro Standard license purchased in November 2024.  
+  
+### What's new in version 0.7
 
-Swedish translation by [eson57](https://github.com/eson57).  
-Italian translation by [Legacychimera247](https://github.com/Legacychimera247).  
-Translation submissions welcome.  
+- Icon updated.
+- Issue with uploads not working after authorization had expired should now be fixed.
 
 ### Features
 
-- Downloading of individual files and folders (as of now, just one at a time).
+- Downloading of individual files and folders.
 - Uploading of individual files, including from an SD card.
 - Deleting and renaming files and folders.
 - Search entire Dropbox or just the currently viewed folder with up to 100 results.
@@ -25,7 +35,7 @@ Translation submissions welcome.
 ### Issues & Limitations
 
 - No sorting of files or folders in the list view, however there is search functionality to locate files quickly.
-- If downloading a file and uploading at the same time, progress bars at bottom of screen may not render properly. Upload progress bar sometimes stays visible after transfer completed; app restart would be a necessary workaround here.
+- If downloading a file and uploading at the same time, progress bars at bottom of screen may not render properly. Upload progress bar sometimes stays visible long after a transfer has completed, restarting app may be necessary in those cases.
 
 ### Navigation
 
@@ -46,4 +56,3 @@ Translation submissions welcome.
 ### Tips
 
 - [Ko-fi](https://ko-fi.com/mjebdev)
-- [PayPal](https://paypal.me/mjebdev)
