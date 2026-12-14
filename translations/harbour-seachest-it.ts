@@ -8,26 +8,8 @@
         <translation>Info</translation>
     </message>
     <message>
-        <source>An unofficial Dropbox client for Sailfish OS.
-
-by Michael J. Barrett
-
-Version 0.5
-Licensed under GNU GPLv3
-
-Swedish translation by Åke Engelbrektson
-
-Italian translation by Legacychimera247</source>
-        <translation>Un client non ufficiale di Dropbox per Sailfish OS.
-
-sviluppato da Michael J. Barrett
-
-Versione 0.5
-Sotto licenza GNU GPLv3
-
-Traduzione svedese di Åke Engelbrektson
-
-Traduzione italiana di Legacychimera247</translation>
+        <source>&lt;p&gt;An unofficial Dropbox client for Sailfish OS.&lt;br&gt;&lt;br&gt;by Michael J. Barrett&lt;br&gt;&lt;br&gt;Version 0.7&lt;br&gt;Licensed under GNU GPLv3&lt;br&gt;&lt;br&gt;Swedish translation by Åke Engelbrektson&lt;br&gt;&lt;br&gt;Italian translation by Legacychimera247&lt;br&gt;&lt;br&gt;&lt;a href=&quot;https://www.flaticon.com/free-icons/inventory&quot; title=&quot;inventory icons&quot;&gt;Inventory icons created by Magnific - Flaticon&lt;/a&gt;&lt;/p&gt;</source>
+        <translation>&lt;p&gt;Un client non ufficiale di Dropbox per Sailfish OS.&lt;br&gt;&lt;br&gt;sviluppato da Michael J. Barrett&lt;br&gt;&lt;br&gt;Versione 0.7&lt;br&gt;Sotto licenza GNU GPLv3&lt;br&gt;&lt;br&gt;Traduzione svedese di Åke Engelbrektson&lt;br&gt;&lt;br&gt;Traduzione italiana di Legacychimera247&lt;br&gt;&lt;br&gt;&lt;a href=&quot;https://www.flaticon.com/free-icons/inventory&quot; title=&quot;inventory icons&quot;&gt;Icone dell&apos;inventario create da Magnific - Flaticon&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -290,6 +272,10 @@ Traduzione italiana di Legacychimera247</translation>
         <source>Overwrite?</source>
         <translation>Sovrascrivi?</translation>
     </message>
+    <message>
+        <source>Download already in progress</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Settings</name>
@@ -367,6 +353,10 @@ Traduzione italiana di Legacychimera247</translation>
     <message>
         <source>Home</source>
         <translation>Pagina iniziale</translation>
+    </message>
+    <message>
+        <source>Upload</source>
+        <translation>Caricamento</translation>
     </message>
     <message>
         <source>Error reauthorizing. Please try submitting request again.</source>
