@@ -8,26 +8,8 @@
         <translation>Om</translation>
     </message>
     <message>
-        <source>An unofficial Dropbox client for Sailfish OS.
-
-by Michael J. Barrett
-
-Version 0.5
-Licensed under GNU GPLv3
-
-Swedish translation by Åke Engelbrektson
-
-Italian translation by Legacychimera247</source>
-        <translation>En inofficiell Dropbox-klient för Sailfish OS.
-
-av Michael J. Barrett
-
-Version 0.5
-Licensierad under GNU GPLv3
-
-Svensk översättning av Åke Engelbrektson
-
-Italiensk översättning av Legacychimera247</translation>
+        <source>&lt;p&gt;An unofficial Dropbox client for Sailfish OS.&lt;br&gt;&lt;br&gt;by Michael J. Barrett&lt;br&gt;&lt;br&gt;Version 0.7&lt;br&gt;Licensed under GNU GPLv3&lt;br&gt;&lt;br&gt;Swedish translation by Åke Engelbrektson&lt;br&gt;&lt;br&gt;Italian translation by Legacychimera247&lt;br&gt;&lt;br&gt;&lt;a href=&quot;https://www.flaticon.com/free-icons/inventory&quot; title=&quot;inventory icons&quot;&gt;Inventory icons created by Magnific - Flaticon&lt;/a&gt;&lt;/p&gt;</source>
+        <translation>&lt;p&gt;En inofficiell Dropbox-klient för Sailfish OS.&lt;br&gt;&lt;br&gt;av Michael J. Barrett&lt;br&gt;&lt;br&gt;Version 0.7&lt;br&gt;Licensierad under GNU GPLv3&lt;br&gt;&lt;br&gt;Svensk översättning av Åke Engelbrektson&lt;br&gt;&lt;br&gt;Italiensk översättning av Legacychimera247&lt;br&gt;&lt;br&gt;&lt;a href=&quot;https://www.flaticon.com/free-icons/inventory&quot; title=&quot;inventory icons&quot;&gt;Inventarieikoner skapade av Magnific – Flaticon&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -290,6 +272,10 @@ Italiensk översättning av Legacychimera247</translation>
         <source>Overwrite?</source>
         <translation>Skriva över?</translation>
     </message>
+    <message>
+        <source>Download already in progress</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>Settings</name>
@@ -367,6 +353,10 @@ Italiensk översättning av Legacychimera247</translation>
     <message>
         <source>Home</source>
         <translation>Hem</translation>
+    </message>
+    <message>
+        <source>Upload</source>
+        <translation>Ladda upp</translation>
     </message>
     <message>
         <source>Error reauthorizing. Please try submitting request again.</source>
