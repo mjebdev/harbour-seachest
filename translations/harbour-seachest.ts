@@ -8,16 +8,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>An unofficial Dropbox client for Sailfish OS.
-
-by Michael J. Barrett
-
-Version 0.5
-Licensed under GNU GPLv3
-
-Swedish translation by Åke Engelbrektson
-
-Italian translation by Legacychimera247</source>
+        <source>&lt;p&gt;An unofficial Dropbox client for Sailfish OS.&lt;br&gt;&lt;br&gt;by Michael J. Barrett&lt;br&gt;&lt;br&gt;Version 0.7&lt;br&gt;Licensed under GNU GPLv3&lt;br&gt;&lt;br&gt;Swedish translation by Åke Engelbrektson&lt;br&gt;&lt;br&gt;Italian translation by Legacychimera247&lt;br&gt;&lt;br&gt;&lt;a href=&quot;https://www.flaticon.com/free-icons/inventory&quot; title=&quot;inventory icons&quot;&gt;Inventory icons created by Magnific - Flaticon&lt;/a&gt;&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -279,6 +270,10 @@ Italian translation by Legacychimera247</source>
     </message>
     <message>
         <source>Overwrite?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Download already in progress</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
