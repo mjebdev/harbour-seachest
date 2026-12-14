@@ -1,7 +1,6 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
 import Nemo.Notifications 1.0
-import Sailfish.Pickers 1.0
 import NetworkAccess 1.0
 import Amber.Web.Authorization 1.0
 
@@ -29,7 +28,6 @@ Page {
 
             Row {
 
-                id: titleRow
                 width: parent.width
                 height: titleLabel.height //Theme.itemSizeHuge + Theme.paddingLarge
 
@@ -51,13 +49,12 @@ Page {
             Row {
 
                 width: parent.width
-                id: versionRow
                 height: appVersionLabel.height + Theme.paddingMedium
 
                 Label {
 
                     id: appVersionLabel
-                    text: "v0.6"
+                    text: "v0.7"
                     font.pixelSize: Theme.fontSizeSmall
                     color: Theme.secondaryColor
                     width: parent.width
@@ -80,7 +77,6 @@ Page {
 
                 width: Theme.iconSizeExtraLarge
                 x: 0.5 * (page.width - Theme.iconSizeExtraLarge)
-                id: iconRow
                 height: Theme.iconSizeExtraLarge
 
                 Image {
@@ -234,12 +230,9 @@ Page {
                 settings.refreshToken = urlString.slice((urlString.indexOf("refresh_token=") + 14));
                 settings.sync();
                 var expiresIn = Number(urlString.slice((urlString.indexOf("expires_in=") + 11), urlString.indexOf("&refresh_token=")));
-                console.log("On Authorize page - expiresIn value is " + expiresIn);
                 var rightNow = Number(Date.now());
                 rightNow = rightNow / 1000;
-                console.log("On Authorize page - should be in seconds - expiresIn value is " + expiresIn + " and rightNow is " + rightNow);
                 tokenWillExpireAt = expiresIn + rightNow;
-                console.log("Did expire time math work out? Value of tokenWillExpireAt equals " + tokenWillExpireAt);
                 authorizationNotifier.previewSummary = qsTr("Authorization Successful");
                 authorizationNotifier.publish();
                 loadingDataBusy.running = false;
