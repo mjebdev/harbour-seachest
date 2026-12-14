@@ -26,7 +26,6 @@ public:
     QByteArray blankString;
     QNetworkReply* reply;
     QVariant responseCode;
-    QString downloadsFolder = QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
     QString cacheFolder = QStandardPaths::writableLocation(QStandardPaths::CacheLocation);
     QFile checkFile;
     QSaveFile myFile;
@@ -363,12 +362,6 @@ public:
 
         if (myDir.cd(path)) return myDir.exists();
         else return false;
-
-    }
-
-    Q_INVOKABLE QString getDlFolderPath() {
-
-        return downloadsFolder; // QML StandardPaths type only for Qt 6.2 onward -- for now using this method.
 
     }
 
