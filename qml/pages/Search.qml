@@ -31,6 +31,9 @@ Page {
 
         if (status === PageStatus.Inactive) {
 
+            // Need way to have this only apply to certain scenarios?
+            // Search page is getting reset if user e.g. cancels file overwrite
+
             busySearching = false;
             listItemsBusy.running = false;
             searchModel.clear();
@@ -205,14 +208,12 @@ Page {
 
     SilicaListView {
 
-        id: searchListView
         model: searchModel
         clip: true
         anchors.fill: parent
 
         header: Column {
 
-            id: headerColumn
             width: parent.width
 
             SearchField {
@@ -253,6 +254,7 @@ Page {
 
                     if (!busySearching) {
 
+                        noResults = false; // To cover user only changing the text switch and/or re-searching following a change made on a separate device etc.
                         busySearching = true;
                         listItemsBusy.running = true;
                         searchModel.clear();
@@ -691,7 +693,7 @@ Page {
 
                             else {
 
-                                downloadNotifier.previewSummary = "Download already in progress";
+                                downloadNotifier.previewSummary = qsTr("Download already in progress");
                                 downloadNotifier.publish();
 
                             }
@@ -704,7 +706,7 @@ Page {
 
                             else {
 
-                                downloadNotifier.previewSummary = "Download already in progress";
+                                downloadNotifier.previewSummary = qsTr("Download already in progress");
                                 downloadNotifier.publish();
 
                             }
@@ -921,7 +923,7 @@ Page {
                     else { // revert to default download folder being system Downloads folder.
 
                         settings.downloadToDownloads = true;
-                        settings.downloadDestination = defaultDownloadsLocation;
+                        settings.downloadDestination = StandardPaths.download;
                         settings.sync();
 
                         if (searchRequest.fileAlreadyExists(settings.downloadDestination + '/' + itemName) && settings.overwriteWarning) pageStack.push(confirmOverwriteDialog, {"fileName": itemName, "fileId": itemID});
@@ -975,7 +977,7 @@ Page {
                     else {
 
                         settings.downloadToDownloads = true;
-                        settings.downloadDestination = defaultDownloadsLocation;
+                        settings.downloadDestination = StandardPaths.download;
                         settings.sync();
 
                         if (searchRequest.fileAlreadyExists(settings.downloadDestination + '/' + itemName + ".zip") && settings.overwriteWarning) pageStack.push(confirmOverwriteDialog, {"fileName": itemName + ".zip", "fileId": itemID});
