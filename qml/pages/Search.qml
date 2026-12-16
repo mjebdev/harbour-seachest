@@ -1014,13 +1014,7 @@ Page {
                     else {
 
                         if (!activeDlTransfer) startDownload();
-
-                        else {
-
-                            downloadNotifier.previewSummary = "Download already in progress";
-                            downloadNotifier.publish();
-
-                        }
+                        // No action necessary if there's an active download as the progress bar will be visible to the user already.
 
                     }
 
@@ -1044,13 +1038,7 @@ Page {
                     else {
 
                         if (!activeDlTransfer) startDownload();
-
-                        else {
-
-                            downloadNotifier.previewSummary = "Download already in progress";
-                            downloadNotifier.publish();
-
-                        }
+                        // No action necessary if there's an active download as the progress bar will be visible to the user already.
 
                     }
 
