@@ -272,10 +272,6 @@
         <source>Overwrite?</source>
         <translation>Skriva över?</translation>
     </message>
-    <message>
-        <source>Download already in progress</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>Settings</name>
